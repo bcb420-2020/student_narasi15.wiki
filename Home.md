@@ -6,5 +6,6 @@ Welcome to the student_narasi15 wiki!
 **Link to Repo**: https://github.com/bcb420-2020/student_narasi15<br/>
 
 ## Journal Entries
+[Initial Setup Task](https://github.com/bcb420-2020/student_narasi15/wiki/Journal-Entry-1---Initial-Setup-Task)
 
 ## Insights
