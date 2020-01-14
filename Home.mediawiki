@@ -4,6 +4,8 @@ __TOC__
 
 == My Info ==
 * '''Name:''' Priyanka Narasimhan
+* '''Major:''' Computer Science
+* '''UofT email:''' priyanka.narasimhan@mail.utoronto.ca
 * '''Github Handle:''' narasi15
 * '''Link to Repo:''' https://github.com/bcb420-2020/student_narasi15
 
