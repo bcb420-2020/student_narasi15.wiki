@@ -15,3 +15,10 @@ Welcome to the student_narasi15 wiki!
 
 ## Insights
 
+##### Table of Contents  
+[Headers](#headers)  
+[Emphasis](#emphasis)  
+...snip...    
+<a name="headers"/>
+## Headers
+
