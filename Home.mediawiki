@@ -13,5 +13,11 @@ __TOC__
 * [[Initial Setup Task | https://github.com/bcb420-2020/student_narasi15/wiki/Journal-Entry-1---Initial-Setup-Task]]
 
 == Insights ==
+ 
+<context... >
+;<insight>
+:<date>
+ 
+{{Vspace}}
 
 
