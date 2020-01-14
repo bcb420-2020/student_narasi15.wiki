@@ -4,6 +4,7 @@ Welcome to the student_narasi15 wiki!
 * [My Info](#my info)
 * [Journal Entries]<project URL#<journal entries>
 * [Insights]<project URL#<insights>
+...snip... 
 
 <a name="my info"/>
 ## My Info
