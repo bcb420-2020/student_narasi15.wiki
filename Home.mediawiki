@@ -8,7 +8,7 @@ __TOC__
 * '''Link to Repo:''' https://github.com/bcb420-2020/student_narasi15
 
 == Journal Entries ==
-* Initial Setup Task-[https://github.com/bcb420-2020/student_narasi15/wiki/Journal-Entry-1---Initial-Setup-Task]
+* [[Initial Setup Task | https://github.com/bcb420-2020/student_narasi15/wiki/Journal-Entry-1---Initial-Setup-Task]]
 
 == Insights ==
 
