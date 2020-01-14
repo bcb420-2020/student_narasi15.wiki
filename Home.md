@@ -1,8 +1,8 @@
 Welcome to the student_narasi15 wiki!
 ## Table of Contents  
-* [My Info]  
-* [Journal Entries]
-* [Insights] 
+* [My Info]<project URL#<my info>
+* [Journal Entries]<project URL#<journal entries>
+* [Insights]<project URL#<insights>
 
 ## My Info
 **Name**: Priyanka Narasimhan<br/>
