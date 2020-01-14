@@ -1,9 +1,10 @@
 Welcome to the student_narasi15 wiki!
 ## Table of Contents  
-* [My Info]<project URL#<my info>
+* [My Info](#headers)
 * [Journal Entries]<project URL#<journal entries>
 * [Insights]<project URL#<insights>
 
+<a name="headers"/>
 ## My Info
 **Name**: Priyanka Narasimhan<br/>
 **Github Handle**: narasi15<br/>
