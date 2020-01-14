@@ -4,7 +4,6 @@ Welcome to the student_narasi15 wiki!
 * [Journal Entries](#journalentries) 
 * [Insights](#insights)  
 
-
 <a name="myinfo"/>
 ## My Info
 **Name**: Priyanka Narasimhan<br/>
@@ -17,3 +16,7 @@ Welcome to the student_narasi15 wiki!
 
 <a name="insights"/>
 ## Insights
+
+- [Table of Contents](#table-of-contents)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
