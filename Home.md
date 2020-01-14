@@ -1,4 +1,10 @@
 Welcome to the student_narasi15 wiki!
+## Table of Contents  
+[Headers](#headers)  
+[Emphasis](#emphasis)  
+...snip...    
+<a name="headers"/>
+## Headers
 
 ## My Info
 **Name**: Priyanka Narasimhan<br/>
