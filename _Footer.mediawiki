@@ -1,2 +1,3 @@
 {{CC-BY}}
 {{CC-BY-2.0|Attribution details}}
+<noinclude>[[Category:Wikipedia file copyright templates|{{PAGENAME}}]]</noinclude>
