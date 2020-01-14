@@ -1,5 +1,4 @@
 Welcome to the student_narasi15 wiki!
-_TOC_
 
 ## My Info
 **Name**: Priyanka Narasimhan<br/>
