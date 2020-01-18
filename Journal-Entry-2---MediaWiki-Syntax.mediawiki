@@ -1,0 +1,34 @@
+== Objectives ==
+The purpose of this page is to experiment with MediaWiki language and document any important syntax that may be useful for future journal entries. This page will constantly updated. 
+<br> Date started: 2019-01-18; 
+
+== Progress ==
+''italic'' <br>
+'''bold''' <br>
+'''''bold & italic''''' <br>
+<tt>Typewriter font</tt> <br>
+ Pre-formatted Text <br>
+<u>Underline</u> <br>
+<s>Strike-through</s> <br>
+<code>Source code</code> <br>
+Invisible comment --> <!-- This is a comment --> <br>
+<pre style="color: red">Coloured Text</pre> <br>
+<br>
+Horizontal divider:
+----
+<br>
+*Bullet 1
+** Bullet 2
+
+# Bullet 1
+## Bullet 2
+<br>
+: Single indent
+:: Double indent
+::::: Multiple indent
+<br>
+
+
+
+== External Resources ==
+
