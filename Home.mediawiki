@@ -11,6 +11,7 @@ __TOC__
 
 == Journal Entries ==
 * [[Initial Setup Task | https://github.com/bcb420-2020/student_narasi15/wiki/Journal-Entry-1---Initial-Setup-Task]]
+* [[MediaWiki Syntax | https://github.com/bcb420-2020/student_narasi15/wiki/Journal-Entry-2---MediaWiki-Syntax]]
 
 == Insights ==
 <!-- 
