@@ -1,5 +1,5 @@
 == Objectives ==
-The purpose of this page is to experiment with MediaWiki language and document any important syntax that may be useful for future journal entries. This page will constantly updated. 
+The purpose of this page is to experiment with MediaWiki language and document any important syntax that may be useful for future journal entries. This page will constantly updated and used as a reference. 
 <br> Date started: 2019-01-18; 
 
 == Progress ==
