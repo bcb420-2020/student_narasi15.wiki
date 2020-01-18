@@ -44,3 +44,5 @@ Tables: <br>
 == External Resources ==
 https://meta.wikimedia.org/wiki/Help:Editing
 
+{{CC-BY}}
+
