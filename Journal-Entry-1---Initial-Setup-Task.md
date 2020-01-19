@@ -19,4 +19,5 @@ Time estimated: 2 h; taken 3 h; date started: 2019-01-10; date completed: 2019-0
 # External Resources
 https://stackoverflow.com/questions/7438313/pushing-to-git-returning-error-code-403-fatal-http-request-failed
 
-{{CC-BY}}
+----
+This copyrighted material is licensed under a Creative Commons Attribution 4.0 International License. Follow the link to learn more.
