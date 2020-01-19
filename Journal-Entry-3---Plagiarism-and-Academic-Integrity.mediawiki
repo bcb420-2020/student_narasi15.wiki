@@ -18,8 +18,9 @@ Time estimated: 2 h; taken  h; date started: 2019-01-19; date completed: 2019-01
 ```
 <br>
 * Referencing a classmate's journal.
-** ''According to student_JoelleJee ...'' 
-* A procedure in the methods section of a journal article, as you would cite it in a technical report  
+** Eg. ''As student_XYZ points in their journal "Docker Setup" (2020-01-14 )...'' 
+* A procedure in the methods section of a journal article, as you would cite it in a technical report 
+** In Ardeshir Bayat's article ''Science, medicine, and the future Bioinformatics'', he points out ''A novel strategy for random sequencing of the whole genome (the so called “shot gun” technique) was used to sequence the genome of Haemophilus influenzae in 1995...''
 
 
 == Conclusions and Outlook ==
@@ -30,3 +31,4 @@ Time estimated: 2 h; taken  h; date started: 2019-01-19; date completed: 2019-01
 * Encourage yourself to agree or disagree with sources that you come across
 
 == External Resources ==
+Fleischmann RD, Adams MD, White O, Clayton RA, Kirkness EF, Kerlavage AR, et al. Whole-genome random sequencing and assembly of Haemophilus influenzae Rd. Science. 1995;269:496–512. [PubMed] [Google Scholar]
