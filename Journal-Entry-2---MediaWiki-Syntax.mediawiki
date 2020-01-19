@@ -11,6 +11,8 @@ The purpose of this page is to experiment with MediaWiki language and document a
 <u>Underline</u> <br>
 <s>Strike-through</s> <br>
 <code>Source code</code> <br>
+ ```int counter = 0;
+    ```
 Invisible comment --> <!-- This is a comment --> <br>
 <pre style="color: red", background:#CEE0F2 border:#A3B1BF>Coloured Text</pre> <br>
 <br>
