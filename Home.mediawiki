@@ -14,12 +14,7 @@ __TOC__
 * [[MediaWiki Syntax | https://github.com/bcb420-2020/student_narasi15/wiki/Journal-Entry-2---MediaWiki-Syntax]]
 
 == Insights ==
-<!-- 
-<context... >
-;<insight>
-:<date>
--->
- 
-{{Vspace}}
+*[[My Insights! | https://github.com/bcb420-2020/student_narasi15/wiki/Insights!]]
+
 
 
