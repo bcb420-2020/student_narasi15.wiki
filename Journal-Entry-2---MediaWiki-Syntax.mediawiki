@@ -44,5 +44,5 @@ Tables: <br>
 == External Resources ==
 https://meta.wikimedia.org/wiki/Help:Editing
 
-{{CC-BY}}
+[[Category:BCH441-2019_Journal]]
 
