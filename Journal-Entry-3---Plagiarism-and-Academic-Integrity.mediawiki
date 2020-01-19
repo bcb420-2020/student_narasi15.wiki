@@ -26,5 +26,6 @@ Time estimated: 2 h; taken  h; date started: 2019-01-19; date completed: 2019-01
 * Distinguish between common knowledge and original material to know when to cite. Especially not being familiar with R, need to know what is most important to cite when writing/learning it.
 * Do not change values that you did not arrive at, this means you have falsified your code output. This offence is called “concoction” and has high penalties. 
 * Whether it be other student's material (from another journal) or your own old code, you must reference everything
+* Encourage yourself to agree or disagree with sources that you come across
 
 == External Resources ==
