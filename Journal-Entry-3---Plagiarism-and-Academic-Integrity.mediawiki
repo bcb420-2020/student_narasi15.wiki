@@ -18,6 +18,7 @@ Time estimated: 2 h; taken  h; date started: 2019-01-19; date completed: 2019-01
 ```
 <br>
 * Referencing a classmate's journal.
+** ''According to student_JoelleJee ...'' 
 * A procedure in the methods section of a journal article, as you would cite it in a technical report  
 
 
