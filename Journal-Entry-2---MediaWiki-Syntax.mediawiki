@@ -10,11 +10,15 @@ The purpose of this page is to experiment with MediaWiki language and document a
  Pre-formatted Text <br>
 <u>Underline</u> <br>
 <s>Strike-through</s> <br>
-<code>Source code</code> <br>
- ```int counter = 0;
-    ```
 Invisible comment --> <!-- This is a comment --> <br>
 <pre style="color: red", background:#CEE0F2 border:#A3B1BF>Coloured Text</pre> <br>
+<code>Source code</code> <br>
+<br>
+```java
+public static void main(String[] args) {    
+    System.out.println("Hello World");  
+}  
+```
 <br>
 Horizontal divider:
 ----
@@ -47,7 +51,8 @@ __TOC__
 
 
 == External Resources ==
-https://meta.wikimedia.org/wiki/Help:Editing
+https://meta.wikimedia.org/wiki/Help:Editing <br>
+https://pygments.org/docs/lexers/
 
 
 
