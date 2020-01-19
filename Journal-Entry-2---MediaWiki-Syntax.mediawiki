@@ -40,6 +40,9 @@ Tables: <br>
 |}
 <br>
 
+Table of Contents:
+__TOC__
+
 
 == External Resources ==
 https://meta.wikimedia.org/wiki/Help:Editing
