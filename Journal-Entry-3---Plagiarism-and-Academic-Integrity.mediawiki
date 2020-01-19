@@ -5,8 +5,9 @@ For any student, academic accomplishments are truly reflected by the integrity o
 Time estimated: 2 h; taken  h; date started: 2019-01-19; date completed: 2019-01-20
 
 == Progress ==
-# Referencing code used from Stack overflow: <br> We need to include the important pieces of information like author, code version, site link. We can even include it as a comment in our part of the code. The following piece of code was referenced and it reads lines from a file.<br>
-Source code
+* Referencing code used from Stack overflow: <br> 
+** We need to include the important pieces of information like author, code version, site link. We can even include it as a comment in our part of the code. The following piece of code was referenced and it reads lines from a file.<br>
+```java
     // Authors: msayag, Ben McCann
     // Code Version: java-8
     // Link:https://stackoverflow.com/questions/5868369/how-to-read-a-large-text-file-line-by-line-using-java/5868412
@@ -14,6 +15,10 @@ Source code
     try (Stream<String> lines = Files.lines(Paths.get(filename), Charset.defaultCharset())) {
         lines.forEachOrdered(line -> process(line));
     }
+```
+<br>
+* Referencing a classmate's journal.
+* A procedure in the methods section of a journal article, as you would cite it in a technical report  
 
 
 == Conclusions and Outlook ==
