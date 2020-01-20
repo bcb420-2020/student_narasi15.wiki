@@ -2,7 +2,7 @@ __NOTOC__
 
 == Objectives ==
 For any student, academic accomplishments are truly reflected by the integrity of their work. Sometimes we easily forget when and how to reference because it is easy to copy paste work from sites. This journal is a reflection on U of T's readings of Plagiarism and Academic Integrity. It will cover some applications of correct referencing material and some of my outlooks on the suggested readings. <br>
-Time estimated: 2 h; taken  h; date started: 2019-01-19; date completed: 2019-01-20
+Time estimated: 2 h; taken  1d; date started: 2019-01-19; date completed: 2019-01-20
 
 == Progress ==
 * Referencing code used from Stack overflow: <br> 
