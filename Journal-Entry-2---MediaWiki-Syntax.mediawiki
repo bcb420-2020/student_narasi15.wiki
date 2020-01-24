@@ -11,7 +11,6 @@ The purpose of this page is to experiment with MediaWiki language and document a
 <u>Underline</u> <br>
 <s>Strike-through</s> <br>
 Invisible comment --> <!-- This is a comment --> <br>
-<pre style="color: red", background:#CEE0F2 border:#A3B1BF>Coloured Text</pre> <br>
 <code>Source code</code> <br>
 <br>
 ```java
@@ -49,7 +48,10 @@ Tables: <br>
 Table of Contents:
 __TOC__
 
-
+```diff
++ highlight in green
+- highlight in red
+```
 == External Resources ==
 https://meta.wikimedia.org/wiki/Help:Editing <br>
 https://pygments.org/docs/lexers/
