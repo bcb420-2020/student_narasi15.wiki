@@ -2,7 +2,7 @@ Welcome to the student_narasi15 wiki!
 
 __TOC__
 
-== My Info ==
+== My Bio ==
 * '''Name:''' Priyanka Narasimhan
 * '''Major:''' Computer Science
 * '''UofT email:''' priyanka.narasimhan@mail.utoronto.ca
