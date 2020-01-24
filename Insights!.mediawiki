@@ -1,11 +1,10 @@
 == My Insights ==
-====
+----
 <i>
 I am quite new to R, and I am slowly being introduced to it through this course and another statistics course I am taking. My first thoughts on R was, what is it and why is it used over SQL for example? Considering that we are working with large data, SQL queries should be much more efficient to optimize, manipulate, update, and output desired data from the database, right? Of course being enrolled in a CS major, I can only think of scenarios dealing with data manipulation using relational structured databases. <br><br>
 However, I don't really think about analyzing data, which in the real world, is quite important to measure performance, highlight inefficiencies, and point out critical information about our data. So when it comes to metrics collection, statistical analysis, or machine learning R may be more useful. We can use R to create meaningful visualizations of our data, using a variety of graphs and data structures. Also, it seems like R can be used with unstructured data (not just on tables of data) and we can use a multitude of operations to interpret data.<br> 
 — 2020-01-24 
 </i>
-====
-
-<br>
 ----
+
+
