@@ -3,8 +3,9 @@ An R notebook is a report-like document that contains chunks of text explaining 
 Time estimated: 2 d; taken ; date started: 2019-02-01; date completed: 
 
 == Progress ==
-* I had a problem creating a new R Notebook in RStudio. I did not have many of the required packages installed. Specifically the error came from a yaml package that RStudio was not able to install. 
+*I had a problem creating a new R Notebook in RStudio. I did not have many of the required packages installed. Specifically the error came from a yaml package that RStudio was not able to install.
 [[https://github.com/bcb420-2020/student_narasi15/blob/master/images/RStudio_error.png|width=500px]]<br>
-** Turns out I had to manually install the package in R, and re-open RStudio.
-** <tt> > installed.packages() </tt>
-** In R go to <tt> Packages & Data > Package Installer</tt>. Select yaml package and hit Install Selected
+**Turns out I had to manually install the package in R, and re-open RStudio.
+**<tt> > installed.packages() </tt>
+**In R go to <tt> Packages & Data > Package Installer</tt>. Select yaml package and hit Install Selected
+----
