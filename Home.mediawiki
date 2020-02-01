@@ -13,6 +13,7 @@ __TOC__
 * [[Initial Setup Task | https://github.com/bcb420-2020/student_narasi15/wiki/Journal-Entry-1---Initial-Setup-Task]]
 * [[MediaWiki Syntax | https://github.com/bcb420-2020/student_narasi15/wiki/Journal-Entry-2---MediaWiki-Syntax]]
 * [[Plagiarism & Academic Integrity | https://github.com/bcb420-2020/student_narasi15/wiki/Journal-Entry-3---Plagiarism-and-Academic-Integrity]]
+* [[Assignment 1 | https://github.com/bcb420-2020/student_narasi15/wiki/4-%E2%80%94-Assignment-%231]]
 
 == Insights ==
 *[[My Insights! | https://github.com/bcb420-2020/student_narasi15/wiki/Insights!]]
