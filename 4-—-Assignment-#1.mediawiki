@@ -8,7 +8,7 @@ Time estimated: 7 d; taken  ; date started: 2019-01-27; date completed:
 Thi
 <br>
 Here is an image of a phage injecting its own DNA to replicate in a host bacteria. <br>
-[](https://en.wikipedia.org/wiki/Phage_therapy#/media/File:Phage_injecting_its_genome_into_bacteria.svg)
+[[https://en.wikipedia.org/wiki/Phage_therapy#/media/File:Phage_injecting_its_genome_into_bacteria.svg]]
 
 
 
