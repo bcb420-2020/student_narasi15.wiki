@@ -7,13 +7,13 @@ Time estimated: 7 d; taken  ; date started: 2019-01-27; date completed:
 '''Context: '''<br>
 Phages and phage treatments are becoming widely popular in helping to cure disorders, bacterial infections and other immune-related illnesses. A phage is essentially a virus that eats bacteria; they find and inject their DNA into specific bacteria to produce more phages. Eventually the bacteria gets filled with so much phage DNA, that it explodes and billions of phages are released to repeat the process. 
 [[https://github.com/bcb420-2020/student_narasi15/blob/master/images/phage.svg]]
-Link: https://en.wikipedia.org/wiki/Phage_therapy#/media/File:Phage_injecting_its_genome_into_bacteria.svg
+''Link: https://en.wikipedia.org/wiki/Phage_therapy#/media/File:Phage_injecting_its_genome_into_bacteria.svg''
+
 <br>
 
 '''Summary of experiment:'''<br>
 
 <br>
-[https://en.wikipedia.org/wiki/Phage_therapy#/media/File:Phage_injecting_its_genome_into_bacteria.svg Here is an image of a phage injecting its own DNA to replicate in a host bacteria.]
 
 
 
