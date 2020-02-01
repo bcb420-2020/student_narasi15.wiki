@@ -9,7 +9,8 @@ Thi
 <br>
 Here is an image of a phage injecting its own DNA to replicate in a host bacteria. <br>
 [https://en.wikipedia.org/wiki/Phage_therapy#/media/File:Phage_injecting_its_genome_into_bacteria.svg text]
-
+[[Image:https://en.wikipedia.org/wiki/Phage_therapy#/media/File:Phage_injecting_its_genome_into_bacteria.svg|50px|link=]]
+https://en.wikipedia.org/wiki/Phage_therapy#/media/File:Phage_injecting_its_genome_into_bacteria.svg
 
 
 == Conclusions and Outlook ==
