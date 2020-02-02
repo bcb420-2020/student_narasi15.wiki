@@ -9,7 +9,7 @@ Time estimated: 2 d; taken ; date started: 2019-02-01; date completed:
 **<tt> > installed.packages() </tt>
 **In R go to <tt> Packages & Data > Package Installer</tt>. Select yaml package and hit Install Selected
 <br><br>
-* I kept seeing the prompt <tt>Update all/some/none? [a/s/n]: </tt> each run, which was annoying. 
+* I kept seeing the prompts like <tt>Update all/some/none? [a/s/n]: </tt>  and <tt>Do you want to install from sources the package which needs compilation? (Yes/no/cancel) </tt> in each run, which was annoying. 
 
 == Conclusions and Outlook ==
 * Working with RStudio was challenging. It was hard to understand why something was not compiling. After some googling I tried uninstalling and re-installing R and RStudio to start fresh, where I still had problems with certain packages like ``dplyr``. <br>
