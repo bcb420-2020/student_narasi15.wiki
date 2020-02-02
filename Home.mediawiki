@@ -14,6 +14,8 @@ __TOC__
 * [[MediaWiki Syntax | https://github.com/bcb420-2020/student_narasi15/wiki/Journal-Entry-2---MediaWiki-Syntax]]
 * [[Plagiarism & Academic Integrity | https://github.com/bcb420-2020/student_narasi15/wiki/Journal-Entry-3---Plagiarism-and-Academic-Integrity]]
 * [[Assignment 1 | https://github.com/bcb420-2020/student_narasi15/wiki/4-%E2%80%94-Assignment-%231]]
+** [[Creating an R Notebook | https://github.com/bcb420-2020/student_narasi15/wiki/4.1-%E2%80%94-Creating-an-R-Notebook]]
+
 
 == Insights ==
 *[[My Insights! | https://github.com/bcb420-2020/student_narasi15/wiki/Insights!]]
