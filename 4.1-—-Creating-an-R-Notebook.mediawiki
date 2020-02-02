@@ -8,4 +8,9 @@ Time estimated: 2 d; taken ; date started: 2019-02-01; date completed:
 **Turns out I had to manually install the package in R, and re-open RStudio.
 **<tt> > installed.packages() </tt>
 **In R go to <tt> Packages & Data > Package Installer</tt>. Select yaml package and hit Install Selected
+<br><br>
+
+== Conclusions and Outlook ==
+* Working with RStudio was challenging. It was hard to understand why something was not compiling. After some googling I tried uninstalling and re-installing R and RStudio to start fresh, where I still had problems with certain packages like ``dplyr``. <br>
+* The RPR-GEO2R.R was a little helpful in guiding me for the next steps, but did not provide much information to solve the package issues I was seeing..
 ----
