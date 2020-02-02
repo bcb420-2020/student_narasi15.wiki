@@ -5,7 +5,7 @@ Time estimated: 7 d; taken  ; date started: 2019-01-27; date completed:
 '''Dataset:''' GSE95573 <br><br>
 '''Title of the paper:''' <br>Whole transcriptome analysis of PBMCs stimulated with either a P. aeruginosa phage PNM lysate or with its bacterial host P. aeruginosa. <br><br>
 '''Context: '''<br>
-Phages and phage treatments are becoming widely popular in helping to cure disorders, bacterial infections and other immune-related illnesses. A phage is essentially a virus that eats bacteria; they find and inject their DNA into specific bacteria to produce more phages. Eventually the bacteria gets filled with so much phage DNA, that it explodes and billions of phages are released to repeat the process. The image below shows a picture of a bacteriophage attached to a host bacteria.  
+Phages and phage treatments are becoming widely popular in helping to cure disorders, bacterial infections and other immune-related illnesses. A phage is essentially a virus that eats bacteria; they find and inject their DNA into specific bacteria to produce more phages. Eventually the bacteria gets filled with so much phage DNA, that it explodes and billions of phages are released to repeat the process. The image below shows a picture of a bacteriophage attached to a host bacteria.  <br>
 [[https://github.com/bcb420-2020/student_narasi15/blob/master/images/phage.svg|width=300px]] <br>
 ''Link: https://en.wikipedia.org/wiki/Phage_therapy#/media/File:Phage_injecting_its_genome_into_bacteria.svg''
 <br>
