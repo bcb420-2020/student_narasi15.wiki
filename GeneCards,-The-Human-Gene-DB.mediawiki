@@ -1,18 +1,24 @@
 Time estimated: 1 d; taken  ; date started: 2020-02-10; date completed: 2020-02-10
 ----
 '''What sort of data is it? What sort of information does it offer us?'''
-** [[GeneCards | https://www.genecards.org/]] is a database that integrates gene-centric data from many data sources and presents human genes with rich annotations in a user-friendly manner. It provides us a query tool called GeneALaCart, which allows you to select certain gene identifiers as well as annotation of interest, and will output a file of GeneCards annotations based on the input query. The knowledge base consists of gene-centric data including genomic, transcriptomic, proteomic, genetic, clinical as well as functional information.
+** GeneCards is a database that integrates gene-centric data from many data sources and presents human genes with rich annotations in a user-friendly manner. The knowledge base consists of gene-centric data including genomic, transcriptomic, proteomic, genetic, clinical as well as functional information.
 '''When and where was is published?'''
-** GeneCards was developed and maintained in the Department of Molecular Genetics at the Weizmann Institute of Science in Israel . Since 1997, GeneCards continues to update its knowledge base by connecting multiple datasources together, and continuously releases updated versions. Latest publication: [[ Genome analysis and knowledge-driven variant interpretation with TGex | https://bmcmedgenomics.biomedcentral.com/articles/10.1186/s12920-019-0647-8]], last year.
+** GeneCards was developed and maintained in the Department of Molecular Genetics at the Weizmann Institute of Science in Israel . Since 1997, GeneCards continues to update its knowledge base by connecting multiple datasources together, and continuously releases updated versions (latest version: Version 4.13 : 3 February 2019). Latest publication: [[ Genome analysis and knowledge-driven variant interpretation with TGex | https://bmcmedgenomics.biomedcentral.com/articles/10.1186/s12920-019-0647-8]], last year.
 
 '''Is this annotation set updated regularly or is it a static source?'''
 ** According to a Wikipedia source, the database "updates on a 3-year cycle of planning, implementation, development, semi-automated quality assurance, and deployment."
+** Partnered with Biotech companies to provide funds to keep the database current
 
-# '''Where can I find this data?'''
+'''Where can I find this data?'''
+** The data can be found and extracted from on the [[website | https://www.genecards.org/]]. It provides us a query tool called GeneALaCart, which allows you to select certain gene identifiers as well as annotation of interest, and will output a tabulated file of GeneCards annotations based on the input query. GeneAnalytics is also another interactive tool which will output enriched gene associations from GeneCards and MalaCards (which are minicards on human gene diseases/disorders). 
 
-# '''How is the data formatted and released? Does it exist in some sort of standard file format?'''
+'''How is the data formatted and released? Does it exist in some sort of standard file format?'''
+** Must create an account (free, trial for 3 months, up to 100 queries) to use GeneAlaCart. You can enter the gene, or a batch list of genes, with selected annotations or identifiers of your interest. The tool will extract information from GeneCards and output in excel, json or zip file. 
 
-# '''What identifiers are associated with these annotations?'''
+'''What identifiers are associated with these annotations?'''
+** GeneCards have categories, which are mainly based on Entrez Gene type and status, as well as several other factors. 
+** GC ids will always remain with their original genes and will not be reused with other symbols.
+** There are also synonyms and aliases for relevant GeneCards extracted from databases such as OMIM, HGNC, Entrez Gene, UniProtKB, Emsembl ..etc. So based on what database we extract from, we will have different identifiers. 
 
 === Resources===
 https://en.wikipedia.org/wiki/GeneCards
