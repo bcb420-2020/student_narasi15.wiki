@@ -2,7 +2,7 @@
 * Set up Student Wiki Page in repo
 * Start course journal on repo wiki.
 * Create new image and container from the bcb420 Dockerfile, after installing Docker <br>
-Time estimated: 2 h; taken 3 h; date started: 2019-01-10; date completed: 2019-01-10
+Time estimated: 2 h; taken 3 h; date started: 2020-01-10; date completed: 2020-01-10
 
 # Progress
 * Successfully setup wiki page
