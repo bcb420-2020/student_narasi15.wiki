@@ -1,6 +1,6 @@
 == Objectives ==
 This journal entry will outline my progress while completing assignment 1. <br>
-Time estimated: 7 d; taken  ; date started: 2019-01-27; date completed: 
+Time estimated: 7 d; taken: 8 d; date started: 2020-01-27; date completed: 2020-02-04
 ----
 '''Dataset:''' GSE95573 <br><br>
 '''Title of the paper:''' <br>Whole transcriptome analysis of PBMCs stimulated with either a P. aeruginosa phage PNM lysate or with its bacterial host P. aeruginosa. <br><br>
