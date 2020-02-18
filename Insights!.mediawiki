@@ -1,6 +1,13 @@
 == My Insights ==
 ----
 <i>
+"I enjoy using RStudio, it's IDE is intuitive and simple to navigate through. It gives you options with creating Rmarkdown and Rnotebook files too. I learnt how to import data from my local machine into a remote RStudio environment. This can be configured in Kitematic, by setting a container’s “Volumes” setting to some local directory on your computer, and anything you save in the kitematic folder in the RStudio server within the container will actually be saved on your computer. The command line provides useful messages upon hitting error code, for easier debugging. Also, it provides you a smaller sidebar window to view any graphs/plots that you create. Overall RStudio is quite promising and has even helped me with some of my Stats assignments. <br>
+— 2020-02-18 
+</i>
+
+<br>
+
+<i>
 "I am quite new to R, and I am slowly being introduced to it through this course and another statistics course I am taking. My first thoughts on R was, what is it and why is it used over SQL for example? Considering that we are working with large data, SQL queries should be much more efficient to optimize, manipulate, update, and output desired data from the database, right? Of course being enrolled in a CS major, I can only think of scenarios dealing with data manipulation using relational structured databases. <br><br>
 However, I don't really think about analyzing data, which in the real world, is quite important to measure performance, highlight inefficiencies, and point out critical information about our data. So when it comes to metrics collection, statistical analysis, or machine learning R may be more useful. We can use R to create meaningful visualizations of our data, using a variety of graphs and data structures. Also, it seems like R can be used with unstructured data (not just on tables of data) and we can use a multitude of operations to interpret data."<br> 
 — 2020-01-24 
