@@ -1,10 +1,16 @@
 == Objectives ==
 This journal entry will outline my progress while completing assignment 1. <br>
 Time estimated: 7 d; taken: 8 d; date started: 2020-01-27; date completed: 2020-02-04
+<br> ''This page had to re-updated after switching datasets''
 ----
-'''Dataset:''' GSE95573 <br><br>
-'''Title of the paper:''' <br>Whole transcriptome analysis of PBMCs stimulated with either a P. aeruginosa phage PNM lysate or with its bacterial host P. aeruginosa. <br><br>
+'''Dataset:''' GSE136864 <br><br>
+'''Title of the paper:''' <br>The ETS transcription factor ELF1 regulates a critical, broadly antiviral program distinct from the type I interferon response. <br><br>
 '''Context: '''<br>
+ELF1 is a protein found in humans, and expressed by the ELF1 gene. This protein is found primarily in lymphocytes, white blood cells, that provide immune responses to attack foreign objects detected in the body. Usually when a virus enters the body, proteins called interferons are released which inhibit replication of the virus. However it was discovered that through this experiment the ELF1 transcriptional program is distinct from interferons and provides an additional layer to the immune system's response.
+<br> Note: Transcription is the first step in gene expression, where DNA is used as a template to form messenger RNA which contain the blueprints for creating polypeptides and other proteins. <br>
+<br>
+In this experiment, the growth of viral infections were studied in the presence of the ELF1 gene. 
+
 Phages and phage treatments are becoming widely popular in helping to cure disorders, bacterial infections and other immune-related illnesses. A phage is essentially a virus that eats bacteria; they find and inject their DNA into specific bacteria to produce more phages. Eventually the bacteria gets filled with so much phage DNA, that it explodes and billions of phages are released to repeat the process. The image below shows a picture of a bacteriophage attached to a host bacteria.  <br>
 [[https://github.com/bcb420-2020/student_narasi15/blob/master/images/phage.svg|width=300px]] <br>
 ''Link: https://en.wikipedia.org/wiki/Phage_therapy#/media/File:Phage_injecting_its_genome_into_bacteria.svg''
@@ -26,4 +32,5 @@ Phages and phage treatments are becoming widely popular in helping to cure disor
 
 
 == External Resources ==
-https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE95573
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136864 <br>
+https://www.khanacademy.org/science/biology/gene-expression-central-dogma/transcription-of-dna-into-rna/a/overview-of-transcription
