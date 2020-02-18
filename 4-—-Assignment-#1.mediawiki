@@ -9,23 +9,17 @@ Time estimated: 7 d; taken: 8 d; date started: 2020-01-27; date completed: 2020-
 ELF1 is a protein found in humans, and expressed by the ELF1 gene. This protein is found primarily in lymphocytes, white blood cells, that provide immune responses to attack foreign objects detected in the body. Usually when a virus enters the body, proteins called interferons are released which inhibit replication of the virus. However it was discovered that through this experiment the ELF1 transcriptional program is distinct from interferons and provides an additional layer to the immune system's response.
 <br> Note: Transcription is the first step in gene expression, where DNA is used as a template to form messenger RNA which contain the blueprints for creating polypeptides and other proteins. <br>
 <br>
-In this experiment, the growth of viral infections were studied in the presence of the ELF1 gene. 
-
-Phages and phage treatments are becoming widely popular in helping to cure disorders, bacterial infections and other immune-related illnesses. A phage is essentially a virus that eats bacteria; they find and inject their DNA into specific bacteria to produce more phages. Eventually the bacteria gets filled with so much phage DNA, that it explodes and billions of phages are released to repeat the process. The image below shows a picture of a bacteriophage attached to a host bacteria.  <br>
-[[https://github.com/bcb420-2020/student_narasi15/blob/master/images/phage.svg|width=300px]] <br>
-''Link: https://en.wikipedia.org/wiki/Phage_therapy#/media/File:Phage_injecting_its_genome_into_bacteria.svg''
-<br>
 
 '''Summary of experiment:'''<br>
-* The experiment studies the immune responses of peripheral blood mononuclear cells (PBMCs) which are the major cells that are linked with immunity in the human body. 
-* The PBMCs were sampled from a healthy human donor, were stimulated for 20 h followed by lysis and RNA extraction. 
-* Three types of tests were performed: 
-** a control sample with no stimulation of phages
-** a sample introducing P. aeruginosa phage PNM lysate
-** and a sample with P. aeruginosa strain 573
+* In this experiment, the growth of viral infections and host responses were studied in the presence of the ELF1 gene.
+* A549 cells (found in human lung tissue) were either:
+** not transduced, or
+** transduced with the empty vector
+** transduced with ELF1-WT
+** transduced with ELF1-R8A mutant
+* Indicated cultures were also stimulated under interferon beta for 6hrs and 48 hrs. For example, the image below shows the process after A549 cells were transduced and after 48 hrs, cells were introduced to the influenza A virus. High-content microscopy was then conducted to determine % of virus-infected cells. 
 <br>
-
-
+[[https://github.com/bcb420-2020/student_narasi15/blob/master/images/phage.svg|width=300px]] <br>
 
 == Conclusions and Outlook ==
 
