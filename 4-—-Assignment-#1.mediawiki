@@ -1,6 +1,6 @@
 == Objectives ==
 This journal entry will outline my progress while completing assignment 1. <br>
-Time estimated: 7 d; taken: 8 d; date started: 2020-01-27; date completed: 2020-02-04
+Time estimated: 7 d; taken: 8 d; date started: 2020-01-27; date completed: 2020-02-18
 <br> ''This page had to re-updated after switching datasets''
 ----
 '''Dataset:''' GSE136864 <br><br>
