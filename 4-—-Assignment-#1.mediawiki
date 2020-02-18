@@ -17,14 +17,16 @@ ELF1 is a protein found in humans, and expressed by the ELF1 gene. This protein 
 ** transduced with the empty vector
 ** transduced with ELF1-WT
 ** transduced with ELF1-R8A mutant
-* Indicated cultures were also stimulated under interferon beta for 6hrs and 48 hrs. For example, the image below shows the process after A549 cells were transduced and after 48 hrs, cells were introduced to the influenza A virus. High-content microscopy was then conducted to determine % of virus-infected cells. 
+* Indicated cultures were also stimulated under interferon beta for 6hrs and 48 hrs. For example, the image below shows the process after A549 cells were transduced and after 48 hrs, cells were introduced to the influenza A virus. High-content microscopy was then conducted to determine % of virus-infected cells. The image below shows this exact process.
 <br>
-[[https://github.com/bcb420-2020/student_narasi15/blob/master/images/phage.svg|width=300px]] <br>
+[[https://github.com/bcb420-2020/student_narasi15/blob/master/images/exp.png|width=300px]] <br>
+<br> ''Link: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6932815/figure/ppat.1007634.g002/''
 
 == Conclusions and Outlook ==
-
+I was interested in choosing an experiment related to the immune system and its response to viral infections (in the recent news of the corona virus outbreak).<br>
+I had to switch between datasets because I realized my data set did not contain counts of RNA seq data. Using the GEO NCBI search engine, it was quite easy to apply filters and search for an alternate dataset that matched my interests. 
 
 
 == External Resources ==
-https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136864 <br>
-https://www.khanacademy.org/science/biology/gene-expression-central-dogma/transcription-of-dna-into-rna/a/overview-of-transcription
+GEO Accession viewer. (n.d.). Retrieved from https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136864 <br>
+Transcription: an overview of DNA transcription (article). (n.d.). Retrieved from https://www.khanacademy.org/science/biology/gene-expression-central-dogma/transcription-of-dna-into-rna/a/overview-of-transcription
