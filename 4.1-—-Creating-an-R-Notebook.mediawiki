@@ -8,10 +8,28 @@ Time estimated: 2 d; taken ; date started: 2020-02-01; date completed:
 **Turns out I had to manually install the package in R, and re-open RStudio.
 **<tt> > installed.packages() </tt>
 **In R go to <tt> Packages & Data > Package Installer</tt>. Select yaml package and hit Install Selected
-<br><br>
+<br>
 * I kept seeing the prompts like <tt>Update all/some/none? [a/s/n]: </tt>  and <tt>Do you want to install from sources the package which needs compilation? (Yes/no/cancel) </tt> in each run, which was annoying. 
+<br>
+* I realized the mistake was that I was not running RStudio from the Docker image that was provided for us with the necessary packages. This was much easier to get RStudio up and running remotely! <br>
+* I was able to Download the data, and supplementary files using the sample code provided <br>
+* My data contained over 63,000 rows of information, and it was confusing on how to decide what to keep. I decided to go about it in this order: <br>
+** First check for any duplicate row name (there were none!) <br>
+** Define the groups: <br>
+*** "Treatment": tells us which was transduced in this test, it could be either empty, ELF1, cell or R8A <br>
+*** "trial_num" - replicate number <br>
+*** "Test_run": is just a concatenation of the 2 columns Treatment and mock_or_IFN to get the name of a sample test run <br>
+** Then map the 63,678 Ensembl (ENSG) genes to HUGO symbols.<br>
+** Remove the rows with low counts (reduced our data to 14935 rows). <br>
+** Keep the rows that do not map to a HUGO symbol <br>
+<br>
+
 
 == Conclusions and Outlook ==
 * Working with RStudio was challenging. It was hard to understand why something was not compiling. After some googling I tried uninstalling and re-installing R and RStudio to start fresh, where I still had problems with certain packages like ``dplyr``. <br>
-* The RPR-GEO2R.R was a little helpful in guiding me for the next steps, but did not provide much information to solve the package issues I was seeing..
+* The RPR-GEO2R.R was a little helpful in guiding me initially, but did not provide much information to solve the package issues I was seeing.. Once I got past the issue of setting up RStudio, this was a great reference <br>
+* I found normalization to be the challenging part of the assignment. I attempted to follow the normalization methods provided in the lecture slides, however I could not see any major differences between my normalized data and the original data. I was not able to make any meaningful interpretations out of post-normalization. <br>
+* My data included a lot of outliers in both extremes, so I assumed TTM will allow me to remove the upper and lower percentages to see a difference. However I should have also tried another normalization approach. <br>
+* Ultimately, I was able to produce a file that contained my cleaned, normalized data including the Ensembl genes with their associated HUGO symbols. 
+
 ----
