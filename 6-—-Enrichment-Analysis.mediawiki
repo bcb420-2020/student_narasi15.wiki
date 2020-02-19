@@ -1,4 +1,4 @@
-Time estimated: 3 d; taken  ; date started: 2020-02-18; date completed: 
+Time estimated: 3 d; taken 2d; date started: 2020-02-18; date completed: 2020-02-19
 ----
 == Process ==
 * Copy all the HUGO symbols to the query input box <br>
