@@ -5,9 +5,15 @@ Time estimated: 3 d; taken  ; date started: 2020-02-18; date completed:
 * Select the following parameters as shown in the image and click ''Run query.''
 [[https://github.com/bcb420-2020/student_narasi15/blob/master/images/parameters_gprofiler.png|width=200px]] <br>
 * For any ambiguous warnings, remove ambiguous identifiers by manually selecting each gene to its correct annotation, and re-run the query. <br>
+* Under the ''Results'' tab, a plot is generated, similar to a scatter-plot. The x-axis contains terms that are grouped and colour-coded based on the selected data sources. <br>
+* Under the ''Detailed Results'' tab, we can see the top results of each term of each data source.
 
 ----
-'''What is the top term returned in each data source?'''
+'''What is the top term returned in each data source?''' <br>
+As shown in the image below, the top terms for each data source are: GO:0006955, REAC:R-HSA-168256 and WP:WP2328<br>
+
+[[https://github.com/bcb420-2020/student_narasi15/blob/master/images/top_terms.jpg|width=600px]]
+
 <br><br>
 '''How many genes are in each of the above genesets returned?'''
 <br><br>
