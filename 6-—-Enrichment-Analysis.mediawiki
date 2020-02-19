@@ -56,16 +56,17 @@ After modifying the term size, we get different results for the top terms in eac
 <br><br>
 '''Which of the 4 ovarian cancer expression subtypes do you think this list represents?'''
 <br>
-Gene expression subtypes: mesenchymal, immunoreactive, proliferative, and differentiated
+Gene expression subtypes: mesenchymal, immunoreactive, proliferative, and differentiated <br>
+The top results under each data source include terms like: "immune response", "Immune System" and "Allograt rejection" (which is an immunologic destruction of transplanted tissues or organs). So the gene list most likely represents the immunoreactive gene expression subtype.
 <br>
 <br>
 '''Bonus!'''
 <br>
-Keeping the term size 5-200, none of the pathways contain the TFEC gene. When switching the term size back to the default (2-10000), we see that the terms associated with TFEC are all part of the Go biological process data source, they are GO:0051716, GO:0006950 and GO:0050896.
+Keeping the term size 5-200, none of the pathways contain the TFEC gene. When switching the term size back to the default (2-10000), we see that the terms associated with TFEC are all part of the Go biological process data source, they are GO:0051716, GO:0006950 and GO:0050896. There were no associations with the Reactome or WikiPathways data sources. 
 
 <br>
 == External Resources ==
-* https://biit.cs.ut.ee/gprofiler/page/docs <br>
-* https://enrichmentmap.readthedocs.io/en/docs-2.2/Tutorial_GProfiler.html <br>
-* https://biit.cs.ut.ee/gprofiler_archive/r1270_e75_eg22/web/help.cgi?help_id=4 <br>
-* https://bioinformaticsdotca.github.io/Pathways_2019_Module2_Lab-GProfiler
+* (n.d.). Retrieved from https://biit.cs.ut.ee/gprofiler/page/docs <br>
+* g:Profiler Tutorial. (n.d.). Retrieved from https://enrichmentmap.readthedocs.io/en/docs-2.2/Tutorial_GProfiler.html <br>
+* (n.d.). Retrieved from https://biit.cs.ut.ee/gprofiler_archive/r1270_e75_eg22/web/help.cgi?help_id=4<br>
+* Over-representation analysis (ORA) practical lab: g:Profiler. (n.d.). Retrieved from https://bioinformaticsdotca.github.io/Pathways_2019_Module2_Lab-GProfiler
