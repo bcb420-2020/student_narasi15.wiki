@@ -16,7 +16,34 @@ As shown in the image below, the top terms for each data source are: <br>GO:0006
 
 <br><br>
 '''How many genes are in each of the above genesets returned?'''
-<br><br>
+<br>
+T is our gene set size, the T values are displayed for each gene set below. <br>
+{| class="wikitable" style="color:blue; background-color:#ffffcc;" cellpadding="10"
+|Term ID
+|T
+|Q
+|TnQ
+|U
+|-
+|GO:0006955
+|2286
+|427
+|283
+|17847
+|-
+|REAC:R-HSA-168256
+|2146
+|327 
+|221 
+|10565 
+|-
+|WP:WP2328
+|88
+|259 
+|32 
+|6507 
+|}
+<br>
 '''How many genes from our query are found in the above genesets?'''
 <br><br>
 '''Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?'''
