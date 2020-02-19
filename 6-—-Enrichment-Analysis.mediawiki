@@ -1,5 +1,9 @@
 Time estimated: 3 d; taken  ; date started: 2020-02-18; date completed: 
 ----
+== Process ==
+* Copy all the HUGO symbols to the query input box <br>
+
+----
 '''What is the top term returned in each data source?'''
 <br><br>
 '''How many genes are in each of the above genesets returned?'''
