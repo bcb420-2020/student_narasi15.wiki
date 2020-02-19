@@ -24,3 +24,9 @@ As shown in the image below, the top terms for each data source are: GO:0006955,
 '''Which of the 4 ovarian cancer expression subtypes do you think this list represents?'''
 <br><br>
 '''Bonus!'''
+
+<br>
+== External Resources ==
+* https://biit.cs.ut.ee/gprofiler/page/docs <br>
+* https://enrichmentmap.readthedocs.io/en/docs-2.2/Tutorial_GProfiler.html <br>
+* https://biit.cs.ut.ee/gprofiler_archive/r1270_e75_eg22/web/help.cgi?help_id=4
