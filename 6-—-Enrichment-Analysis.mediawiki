@@ -47,8 +47,12 @@ T is our gene set size, the T values are displayed for each gene set below. <br>
 '''How many genes from our query are found in the above genesets?'''
 <br>
 TnQ is the number of genes that overlap between our gene list and gene-set. The values are listed in the table above, for each of the terms. 
-<br>
+<br><br>
 '''Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?'''
+<br>
+After modifying the term size, we get different results for the top terms in each data source. Shown in the image below: <br>
+[[https://github.com/bcb420-2020/student_narasi15/blob/master/images/modify_term_size.jpg|width=600px]]
+
 <br><br>
 '''Which of the 4 ovarian cancer expression subtypes do you think this list represents?'''
 <br><br>
