@@ -57,6 +57,8 @@ After modifying the term size, we get different results for the top terms in eac
 '''Which of the 4 ovarian cancer expression subtypes do you think this list represents?'''
 <br><br>
 '''Bonus!'''
+<br>
+The terms associated with TFEC are GO:0051716, GO:0006950 and GO:0050896
 
 <br>
 == External Resources ==
