@@ -58,7 +58,7 @@ After modifying the term size, we get different results for the top terms in eac
 <br><br>
 '''Bonus!'''
 <br>
-The terms associated with TFEC are GO:0051716, GO:0006950 and GO:0050896
+Keeping the term size 5-200, none of the pathways contain the TFEC gene. When switching the term size back to the default (2-10000), we see that the terms associated with TFEC are GO:0051716, GO:0006950 and GO:0050896.
 
 <br>
 == External Resources ==
