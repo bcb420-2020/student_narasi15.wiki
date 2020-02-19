@@ -56,4 +56,5 @@ T is our gene set size, the T values are displayed for each gene set below. <br>
 == External Resources ==
 * https://biit.cs.ut.ee/gprofiler/page/docs <br>
 * https://enrichmentmap.readthedocs.io/en/docs-2.2/Tutorial_GProfiler.html <br>
-* https://biit.cs.ut.ee/gprofiler_archive/r1270_e75_eg22/web/help.cgi?help_id=4
+* https://biit.cs.ut.ee/gprofiler_archive/r1270_e75_eg22/web/help.cgi?help_id=4 <br>
+* https://bioinformaticsdotca.github.io/Pathways_2019_Module2_Lab-GProfiler
