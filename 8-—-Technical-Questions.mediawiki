@@ -4,7 +4,22 @@ This journal covers the Technical Question unit of the Basic course prep under t
 Time estimated: 2 h; taken 2h ; date started: 2020-02-20; date completed: 2020-02-20
 
 == Process == 
+* There are 5 general mailing lists in R, which are intended for asking questions and creating discussions on R software. 
+** R-announce: Announcements about newly developed R code and features <br>
+** R-help: Discussions about problems and solutions <br>
+** R-package-devel: Mainly for R package development inquiries <br>
+** R-devel: Code development <br>
+** R-package: Announcements on enhanced/new packages
+<br>
+R also provides mailing lists for platform-specific questions, for example (R-sig-Mac, R-sig-Debian and R-sig-Fedora). <br>
+
 
 == Conclusions and Outlook ==
+* Before posting in R mailing lists, do your basic research, using R prompts <code>help.search("keyword")</code>, <code>apropos("keyword")</code> and <code>RSiteSearch("keyword")</code> <br>
+* Avoid HTML posting, and attachments (other than PS, PDF, and a few image file formats) <br>
+* When reporting a bug, make sure you have read R-faq first, then copy-paste the output given by <code>sessionInfo()</code> into your message. Provide the full version number of R and platform that the error was derived on. A common mistake is that you report an error that was fixed in a newer R version. So always make sure you upgrade before confirming any unexpected behaviour. <br>
+* Try posting more meaningful descriptions when an error occurs. Rather than "R crashed". Provide small, runnable code snippets. 
 
 == External Resources ==
+* https://www.r-project.org/mail.html <br>
+* https://www.r-project.org/posting-guide.html
