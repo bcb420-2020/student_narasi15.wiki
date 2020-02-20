@@ -1,10 +1,14 @@
 __NOTOC__
 == Objectives ==
 This journal covers the Netiquette unit of the Preparatory Materials. <br>
-Time estimated: 2 h; taken ; date started: 2020-02-20; date completed: 2020-02-19
+Time estimated: 2 h; taken 2h ; date started: 2020-02-20; date completed: 2020-02-20
 
 == Process ==
-This section was an easy read, I was able to reflect on my habits when posting questions to class forums. 
+This section was an easy read, I was able to reflect on my habits when posting questions to class forums. <br>
+Answers to the Self-Evaluation Questions: <br>
+# Bad. Posting a screenshot of an error is more work for the reader to manually type the error when searching through Google. Also the poster should have tried to do a google search themselves before posting the question. <br>
+# Bad. Zachary's question has to do with an error in downloading a package which is a completely different topic than searching for a specific function. Should be posted as a separate thread. <br>
+# Good. Not needed. A direct response to someone's post, is more than enough to say you are directly addressing that person.
 
 == Conclusions and Outlook ==
 Some of the important take-aways I found on this unit are: <br>
@@ -16,6 +20,11 @@ Some of the important take-aways I found on this unit are: <br>
 ** MWE of the code snippet/ your solution (no screenshots) <br> 
 ** Brief description of the error you faced (copy paste the error) <br>
 ** Showing the effort from your side, by asking thought-provoking questions. (ie. show that you really put some into the question before you even ask the question) <br>
-** Acknowledge those that have helped out, those that have responded to your threads. Resolve threads that provide solutions. 
+** Acknowledge those that have helped out, those that have responded to your threads. Resolve threads that provide solutions. <br>
+* Ensure your question is well written, grammar, spelling, well explained, to efficiently get your point across to the reader. Not too wordy. <br>
+* Be patient when waiting for answers. Avoid reposting. Sometimes the readers are taking long, because they cannot come up with a helpful answer. <br>
+* Do not comment if you are not intending to help out. <br>
+
 
 == External Resources ==
+http://www.catb.org/~esr/faqs/smart-questions.html
