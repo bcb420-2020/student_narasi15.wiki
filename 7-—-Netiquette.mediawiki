@@ -27,4 +27,4 @@ Some of the important take-aways I found on this unit are: <br>
 
 
 == External Resources ==
-http://www.catb.org/~esr/faqs/smart-questions.html
+(n.d.). Retrieved from http://www.catb.org/~esr/faqs/smart-questions.html
