@@ -2,6 +2,20 @@ __NOTOC__
 == Objectives ==
 This journal covers the Netiquette unit of the Preparatory Materials. <br>
 Time estimated: 2 h; taken ; date started: 2020-02-20; date completed: 2020-02-19
+
 == Process ==
+This section was an easy read, I was able to reflect on my habits when posting questions to class forums. 
+
 == Conclusions and Outlook ==
+Some of the important take-aways I found on this unit are: <br>
+* Including brief, yet informative subject lines when making a public post on a forum, or sending an email. <br>
+* Thread Hijacking - misusing other poster's threads by replying with new questions that divert from the original post's topic of interest.  <br>
+* Reading all posted questions before coming up with your own (in case your question was already answered). <br>
+* Making the most of your post, and making your post useful for the readers to answer, and other students to learn off of, by providing the relevant information: <br>
+** A process of what you did <br>
+** MWE of the code snippet/ your solution (no screenshots) <br> 
+** Brief description of the error you faced (copy paste the error) <br>
+** Showing the effort from your side, by asking thought-provoking questions. (ie. show that you really put some into the question before you even ask the question) <br>
+** Acknowledge those that have helped out, those that have responded to your threads. Resolve threads that provide solutions. 
+
 == External Resources ==
