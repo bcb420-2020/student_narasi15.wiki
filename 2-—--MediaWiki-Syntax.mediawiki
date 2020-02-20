@@ -55,6 +55,10 @@ __TOC__
 Adding an image:
 First upload image in github, copy paste the URL of that image
 <tt> [[https://github.com/bcb420-2020/student_narasi15/blob/master/images/pup.png|width=100px]] </tt>
+<br>
+<br>
+
+
 == External Resources ==
 https://meta.wikimedia.org/wiki/Help:Editing <br>
 https://pygments.org/docs/lexers/
