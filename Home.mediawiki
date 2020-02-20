@@ -15,8 +15,8 @@ __TOC__
 * [[Plagiarism & Academic Integrity | https://github.com/bcb420-2020/student_narasi15/wiki/3-%E2%80%94--Plagiarism-and-Academic-Integrity]]
 * [[Assignment 1 | https://github.com/bcb420-2020/student_narasi15/wiki/4-%E2%80%94-Assignment-%231]]
 ** [[Creating an R Notebook | https://github.com/bcb420-2020/student_narasi15/wiki/4.1-%E2%80%94-Creating-an-R-Notebook]]
-* [[Homework 1 | https://github.com/bcb420-2020/student_narasi15/wiki/GeneCards,-The-Human-Gene-DB]]
-* [[Homework 2 | https://github.com/bcb420-2020/student_narasi15/wiki/6-%E2%80%94-Enrichment-Analysis]]
+* [[Homework 1 | https://github.com/bcb420-2020/student_narasi15/wiki/GeneCards,-The-Human-Gene-DB]] - GeneCards, The Human DB
+* [[Homework 2 | https://github.com/bcb420-2020/student_narasi15/wiki/6-%E2%80%94-Enrichment-Analysis]] - Enrichment Analysis
 
 
 == Insights ==
