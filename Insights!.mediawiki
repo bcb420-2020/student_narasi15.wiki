@@ -1,6 +1,16 @@
 == My Insights ==
 ----
 <i>
+"Working through the netiquette unit made me realize some of my bad habits when posting, including: posting questions with just the error message with no context on how the error was reached and posting questions before checking if a similar question has already been posted and answered earlier. I see a lot of other bad practices used by other students as well (including one post made in a class, that I remember was incredibly inconsiderate and rude, that had to be taken down by the Prof). It's important to keep in mind that to establish a healthy learning environment, we must be considerate about others and not just selfishly use the forum to get the answers that you need. This means, we must take time to follow the other posts made in the forum, participate by promoting discussions and providing positive input, as well as making the most use of the forum by putting more effort when formulating our questions. Students just tend to be caught in a rushed cycle of quickly posting and needing quick answers. <br>
+— 2020-02-20 
+</i>
+----
+<i>
+"Forums and discussion boards like the one on Quercus and Piazza are quite helpful tools, if I have a questions/clarifications to make. I find piazza more helpful in terms of its layout, it is easier to search for questions, post private/public questions, post as an anonymous user, easily enter sections of code/mathematical symbols/special characters when asking a question. I would hope that all courses adopt piazza as the #1 option for forums." <br>
+— 2020-02-20 
+</i>
+----
+<i>
 "I enjoy using RStudio, it's IDE is intuitive and simple to navigate through. It gives you options with creating Rmarkdown and Rnotebook files too. I learnt how to import data from my local machine into a remote RStudio environment. This can be configured in Kitematic, by setting a container’s “Volumes” setting to some local directory on your computer, and anything you save in the kitematic folder in the RStudio server within the container will actually be saved on your computer. The command line provides useful messages upon hitting error code, for easier debugging. Also, it provides you a smaller sidebar window to view any graphs/plots that you create. Overall RStudio is quite promising and has even helped me with some of my Stats assignments. <br>
 — 2020-02-18 
 </i>
