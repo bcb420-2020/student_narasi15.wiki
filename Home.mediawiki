@@ -18,8 +18,7 @@ __TOC__
 * [[Homework 1 | https://github.com/bcb420-2020/student_narasi15/wiki/GeneCards,-The-Human-Gene-DB]] - GeneCards, The Human DB
 * [[Homework 2 | https://github.com/bcb420-2020/student_narasi15/wiki/6-%E2%80%94-Enrichment-Analysis]] - Enrichment Analysis
 * [[Network Etiquette | https://github.com/bcb420-2020/student_narasi15/wiki/7-%E2%80%94-Netiquette]]
-* [[Technical Questions | https://github.com/bcb420-2020/student_narasi15/wiki/8-%E2%80%94-Technical-Questions
-]]
+* [[Technical Questions | https://github.com/bcb420-2020/student_narasi15/wiki/8-%E2%80%94-Technical-Questions]]
 
 
 == Insights ==
