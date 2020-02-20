@@ -1,7 +1,7 @@
 __NOTOC__
 == Objectives ==
 This journal covers the Technical Question unit of the Basic course prep under the Preparatory Materials. <br>
-Time estimated: 2 h; taken 2h ; date started: 2020-02-20; date completed: 2020-02-20
+Time estimated: 2 h; taken 2 h ; date started: 2020-02-20; date completed: 2020-02-20
 
 == Process == 
 * There are 5 general mailing lists in R, which are intended for asking questions and creating discussions on R software. 
@@ -12,7 +12,11 @@ Time estimated: 2 h; taken 2h ; date started: 2020-02-20; date completed: 2020-0
 ** R-package: Announcements on enhanced/new packages
 <br>
 R also provides mailing lists for platform-specific questions, for example (R-sig-Mac, R-sig-Debian and R-sig-Fedora). <br>
-
+<br>
+When creating a minimum working example: <br>
+* Minimum code - Start from scratch, and only add the code that is needed to create the problem. Rename variables and simplify the code as much as possible to make it easier to read. <br>
+* Complete - include code from all related pieces/layers that are executed when running. Do not post images of your code. <br>
+* Reproducible - Mention the problem in full detail when posting the question, and make sure your example causes the same issue. 
 
 == Conclusions and Outlook ==
 * Before posting in R mailing lists, do your basic research, using R prompts <code>help.search("keyword")</code>, <code>apropos("keyword")</code> and <code>RSiteSearch("keyword")</code> <br>
@@ -21,5 +25,5 @@ R also provides mailing lists for platform-specific questions, for example (R-si
 * Try posting more meaningful descriptions when an error occurs. Rather than "R crashed". Provide small, runnable code snippets. 
 
 == External Resources ==
-* https://www.r-project.org/mail.html <br>
-* https://www.r-project.org/posting-guide.html
+* Mailing Lists. (n.d.). Retrieved from https://www.r-project.org/mail.html <br>
+* Posting Guide: How to ask good questions that prompt useful answers. (n.d.). Retrieved from https://www.r-project.org/posting-guide.html
