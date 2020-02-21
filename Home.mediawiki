@@ -17,9 +17,10 @@ __TOC__
 ** [[Creating an R Notebook | https://github.com/bcb420-2020/student_narasi15/wiki/4.1-%E2%80%94-Creating-an-R-Notebook]]
 * [[Homework 1 | https://github.com/bcb420-2020/student_narasi15/wiki/GeneCards,-The-Human-Gene-DB]] - GeneCards, The Human DB
 * [[Homework 2 | https://github.com/bcb420-2020/student_narasi15/wiki/6-%E2%80%94-Enrichment-Analysis]] - Enrichment Analysis
-* [[Data Backups | ]]
+* Data Backups
 * [[Network Etiquette | https://github.com/bcb420-2020/student_narasi15/wiki/7-%E2%80%94-Netiquette]]
 * [[Technical Questions | https://github.com/bcb420-2020/student_narasi15/wiki/8-%E2%80%94-Technical-Questions]]
+* Bioinformatics Information Sources
 
 
 == Insights ==
