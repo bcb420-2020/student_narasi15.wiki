@@ -4,6 +4,15 @@ Time estimated: 2 d; taken:  d; date started: 2020-03-01; date completed:
 ----
 == Progress ==
 Here is some information regarding the dataset that was used in this assignment. ''This dataset had to be re-created since I was not able to create a dataset with all rows having unique HUGO symbols which are defined as rownames of the dataframe. <br><br>
+'''Steps to get RStudio up and running (review):''' <br>
+* Open up Docker QuickStart Terminal 
+* <code>docker pull risserlin/bcb420-base-image</code>
+* <code>docker run -e PASSWORD=<password> --rm -p 8787:8787 risserlin/bcb420-base-image </code>
+* Go to <ip address of the docker machine>:8787 on browser to see RStudio
+* Use <code> docker ps </code> to check all the running containers on  whatever ports
+* Use <code> control + c </code> to terminate docker run process
+
+<br><br>
 '''Dataset:''' GSE136864 <br><br>
 
 == Conclusions and Outlook ==
