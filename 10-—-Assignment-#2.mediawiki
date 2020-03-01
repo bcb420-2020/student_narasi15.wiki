@@ -5,3 +5,7 @@ Time estimated: 2 d; taken:  d; date started: 2020-03-01; date completed:
 == Progress ==
 Here is some information regarding the dataset that was used in this assignment. ''This dataset had to be re-created since I was not able to create a dataset with all rows having unique HUGO symbols which are defined as rownames of the dataframe. <br><br>
 '''Dataset:''' GSE136864 <br><br>
+
+== Conclusions and Outlook ==
+
+== External Resources ==
