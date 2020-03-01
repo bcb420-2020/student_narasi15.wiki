@@ -7,13 +7,14 @@ Here is some information regarding the dataset that was used in this assignment.
 '''Steps to get RStudio up and running (review):''' <br>
 * Open up Docker QuickStart Terminal 
 * <code>docker pull risserlin/bcb420-base-image</code>
-* <code>docker run -e PASSWORD=<password> --rm -p 8787:8787 risserlin/bcb420-base-image </code>
-* Go to <ip address of the docker machine>:8787 on browser to see RStudio
+* <code>docker run -e PASSWORD=pass --rm -p 8787:8787 risserlin/bcb420-base-image </code>
+* Go to ''<code>ip_address_of_the_docker_machine</code>'':8787 on browser to see RStudio, log in with rstudio, pass
 * Use <code> docker ps </code> to check all the running containers on  whatever ports
 * Use <code> control + c </code> to terminate docker run process
 
-<br><br>
-'''Dataset:''' GSE136864 <br><br>
+<br>
+'''Dataset:''' GSE136864 <br>
+''Note: Refer to journal entry Assignment 1 for details on the experiment.''
 
 == Conclusions and Outlook ==
 
