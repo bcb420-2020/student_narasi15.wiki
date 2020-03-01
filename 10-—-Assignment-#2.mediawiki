@@ -17,7 +17,7 @@ Here is some information regarding the dataset that was used in this assignment.
 '''Dataset:''' GSE136864 <br>
 ''Note: Refer to journal entry Assignment 1 for details on the experiment.''
 <br><br>
-I executed the R Notebook from A1, and added the following line to output my collected, cleaned, normalized data as a csv file. I also had to set the working directory to the <tt> Files Pane Location </tt> from <tt>Session -> Set Working Directory</tt>.<br>
+I executed the R Notebook from A1, and added the following line to output my collected, cleaned, normalized data as a csv file. I also had to set the working directory to the <tt> Files Pane Location </tt> from <tt>Session -> Set Working Directory</tt>. When I was able to export and download the file to my local directory, I had to manually shift the HUGO symbol column as the first column, and remove the Ensembl gene identifier columns.<br>
 ```r
 write.table(counts_filtered, file="counts_filtered.csv", sep=",")
 ```
