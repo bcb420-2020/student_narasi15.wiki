@@ -38,7 +38,7 @@ counts_filt
 # write to a txt file
 write.table(counts_filt, file="counts_filtered.txt", sep="")
 ```
-* Finally realized that I was using <code>read.table</code> when I should have used <code>read.csv</code> method.
+* Finally realized that I was using <code>read.table</code> when I should have used <code>read.csv</code> method. The latter helped me load my normalized data. 
 
 == Conclusions and Outlook ==
 
