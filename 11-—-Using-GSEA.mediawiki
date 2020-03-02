@@ -1,3 +1,16 @@
 Time estimated: 2 d; taken ; date started: 2020-02-01; date completed: 
 ----
 == Process ==
+''Process goes here ...''
+
+
+----
+'''What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype?''' <br><br>
+
+'''What is its pvalue, ES, NES and FDR associated with it.''' <br><br>
+
+'''How many genes in its leading edge?''' <br><br>
+
+'''What is the top gene associated with this geneset?''' <br>
+
+== External Resources ==
