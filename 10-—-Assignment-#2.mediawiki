@@ -21,7 +21,21 @@ I executed the R Notebook from A1, and added the following line to output my col
 ```r
 write.table(counts_filtered, file="counts_filtered.csv", sep=",")
 ```
+<br> I had no success in working with a csv file for creating a matrix by columns given a csv file from the last output. So I changed it to txt file, and was able to modify the columns within R. <br>
+```r
+# Modify the table, rename some columns
+counts_filt <- counts_filtered
+counts_filt
+rownames(counts_filt) <- c()
+counts_filt <- counts_filt[, c(1, 19, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18)]
+names(counts_filt)[1] <- "ensembl_gene_id"
+names(counts_filt)[2] <- "hgnc_symbol"
+#counts_filt$ensembl_gene_id <- rownames(counts_filt)
+counts_filt
 
+# write to a txt file
+write.table(counts_filt, file="counts_filtered.txt", sep="")
+```
 
 == Conclusions and Outlook ==
 
