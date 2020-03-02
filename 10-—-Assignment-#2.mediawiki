@@ -22,7 +22,9 @@ Here is some information regarding the dataset that was used in this assignment.
 ```r
 write.table(counts_filtered, file="counts_filtered.csv", sep=",")
 ```
-<br> 
+I saw this error when I tried to load my csv into R <br>
+<code>Error in `[.data.frame`(normalized_count_data, , 3:ncol(normalized_count_data)) : undefined columns selected </code>
+<br> <br>
 * That didn't work, so I changed it to txt file, and was able to modify the columns within R. <br>
 ```r
 # Modify the table, rename some columns
