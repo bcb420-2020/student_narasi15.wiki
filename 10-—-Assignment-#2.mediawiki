@@ -1,4 +1,4 @@
-__NOTOC__
+__TOC__
 == Objectives ==
 This journal entry will outline my progress while completing assignment 2. <br>
 Time estimated: 2 d; taken:  d; date started: 2020-03-01; date completed: 
