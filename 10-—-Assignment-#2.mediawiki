@@ -42,6 +42,11 @@ write.table(counts_filt, file="counts_filtered.txt", sep="")
 ```
 * Finally realized that I was using <code>read.table</code> when I should have used <code>read.csv</code> method. The latter helped me load my normalized data. 
 
-== Conclusions and Outlook ==
+* I had some issues with using model_matrix to assemble the factors that I wanted to use.
+* My heatmap also seemed to be too big as I kept getting a issues with no space
+ 
 
+== Conclusions and Outlook ==
+* I found the majority of the steps, and procedures easy to understand
+* Unfortunately due to lack of time, and balancing other course assignments and midterms, I was not able to complete the assignment. I have finished the majority of it however. 
 == External Resources ==
