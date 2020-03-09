@@ -21,7 +21,7 @@ __TOC__
 * [[Network Etiquette | https://github.com/bcb420-2020/student_narasi15/wiki/7-%E2%80%94-Netiquette]]
 * [[Technical Questions | https://github.com/bcb420-2020/student_narasi15/wiki/8-%E2%80%94-Technical-Questions]]
 * Bioinformatics Information Sources
-* Assignment 2
+* [[Assignment 2 | https://github.com/bcb420-2020/student_narasi15/wiki/10-%E2%80%94-Assignment-%232]]
 * Homework 3 - Practise using GSEA
 
 
