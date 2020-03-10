@@ -43,4 +43,4 @@ Immunoreactive: PROCR <br>
 
 == External Resources ==
 (n.d.). Retrieved from https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html <br>
-http://software.broadinstitute.org/cancer/software/gsea/wiki/index.php/FAQ
+FAQ. (n.d.). Retrieved from http://software.broadinstitute.org/cancer/software/gsea/wiki/index.php/FAQ
