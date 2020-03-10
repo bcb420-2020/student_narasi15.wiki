@@ -8,8 +8,8 @@ Time estimated: 4 hrs ; taken 5 hrs; date started: 2020-03-10; date completed: 2
 
 ----
 '''Explain the reasons for using each of the above parameters.''' <br><br>
-Number of permutations: This field provides generally provides a more precise assessment of significance and produces fewer false positives in the data, so setting this really depends of the size of the dataset. So I kept it as the default 1000, since our dataset size was quite large.<br>
-Collapse: GSEA allows you to upload a CHIP file to map gene IDs to HUGO symbols, and then use the CHIP file to collapse the dataset. We are not using a CHIP file in this case, so this parameter was set to ''No Collapse''. <br>
+Number of permutations: This field provides generally provides a more precise assessment of significance and produces fewer false positives in the data, so setting this really depends of the size of the dataset. So I kept it as the default 1000, since our dataset size was quite large.<br><br>
+Collapse: GSEA allows you to upload a CHIP file to map gene IDs to HUGO symbols, and then use the CHIP file to collapse the dataset. We are not using a CHIP file in this case, so this parameter was set to ''No Collapse''. <br><br>
 Min/Max Size: This parameter tells us which genesets to ignore that contain less that the min number and greater than the max number (according to the GSEA User Guide). To keep consistent with the g:profiler analysis, we decide to use the same values. <br>
 <br><br>
 
