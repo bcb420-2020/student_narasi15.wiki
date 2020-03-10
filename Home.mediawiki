@@ -22,7 +22,7 @@ __TOC__
 * [[Technical Questions | https://github.com/bcb420-2020/student_narasi15/wiki/8-%E2%80%94-Technical-Questions]]
 * Bioinformatics Information Sources
 * [[Assignment 2 | https://github.com/bcb420-2020/student_narasi15/wiki/10-%E2%80%94-Assignment-%232]]
-* [[Homework 3 | https://github.com/bcb420-2020/student_narasi15/wiki/12-%E2%80%94-Practice-using-GSEA]] - Practise using GSEA
+* [[Homework 3 | https://github.com/bcb420-2020/student_narasi15/wiki/11-%E2%80%94-Using-GSEA]] - Practise using GSEA
 
 == Insights ==
 *[[My Insights! | https://github.com/bcb420-2020/student_narasi15/wiki/Insights!]]
