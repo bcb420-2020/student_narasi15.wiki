@@ -1,7 +1,7 @@
 Time estimated: 2 d; taken ; date started: 2020-02-01; date completed: 
 ----
 == Process ==
-''Process goes here ...''
+## First I installed GSEA following the guide. Before downloading I had to register to access the GSEA software. 
 
 
 ----
@@ -14,3 +14,4 @@ Time estimated: 2 d; taken ; date started: 2020-02-01; date completed:
 '''What is the top gene associated with this geneset?''' <br>
 
 == External Resources ==
+https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html
