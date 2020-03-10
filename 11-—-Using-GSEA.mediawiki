@@ -1,4 +1,4 @@
-Time estimated: 2 d; taken ; date started: 2020-02-01; date completed: 
+Time estimated: 4 hrs ; taken 5 hrs; date started: 2020-03-10; date completed: 2020-03-10
 ----
 == Process ==
 # First I installed GSEA following the [[guide | https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html]] . Before downloading I had to register to access the GSEA software. I downloaded the GSEA v4.0.3 version for Mac App.  
@@ -7,6 +7,12 @@ Time estimated: 2 d; taken ; date started: 2020-02-01; date completed:
 # The run was successful, and I was redirected to a page with the results by clicking on the result, under GSEA Reports. 
 
 ----
+'''Explain the reasons for using each of the above parameters.''' <br><br>
+Number of permutations: This field provides generally provides a more precise assessment of significance and produces fewer false positives in the data, so setting this really depends of the size of the dataset. So I kept it as the default 1000, since our dataset size was quite large.<br>
+Collapse: GSEA allows you to upload a CHIP file to map gene IDs to HUGO symbols, and then use the CHIP file to collapse the dataset. We are not using a CHIP file in this case, so this parameter was set to ''No Collapse''. <br>
+Min/Max Size: This parameter tells us which genesets to ignore that contain less that the min number and greater than the max number (according to the GSEA User Guide). To keep consistent with the g:profiler analysis, we decide to use the same values. <br>
+<br><br>
+
 '''What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype?''' <br><br>
 The phenotype referring to na_pos is the Mesenchymal sub type, and the na_neg is the Immunoreactive subtype. <br>
 ''Top gene set for each is:'' <br>
@@ -26,9 +32,15 @@ Immunoreactive: 94(0.7) = 65.8, so about 66 genes
 '''What is the top gene associated with this geneset?''' <br>
 If we click on the GD Details link, in the top row of each subtype, we are lead to the following top genes: <br>
 Mesenchymal: FBN1 <br>
-[[https://github.com/bcb420-2020/student_narasi15/blob/master/images/menschymal_top.png|width=300px]] <br>
+[[https://github.com/bcb420-2020/student_narasi15/blob/master/images/menschymal_top.png|width=550px]] <br>
 Immunoreactive: PROCR <br>
-[[https://github.com/bcb420-2020/student_narasi15/blob/master/images/immuno_top.png|width=300px]] <br>
+[[https://github.com/bcb420-2020/student_narasi15/blob/master/images/immuno_top.png|width=550px]] <br>
+<br>
+<br>
+== Outlooks and Conclusion ==
+* GSEA was fairly easy and intuitive to use, however it took a long time to run the analysis <br>
+* The lecture slides helped out figure how to operate GUI, and which tabs/buttons to click, and where to fill out the parameters easily
 
 == External Resources ==
-https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html
+(n.d.). Retrieved from https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html <br>
+http://software.broadinstitute.org/cancer/software/gsea/wiki/index.php/FAQ
