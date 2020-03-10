@@ -4,16 +4,31 @@ Time estimated: 2 d; taken ; date started: 2020-02-01; date completed:
 # First I installed GSEA following the [[guide | https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html]] . Before downloading I had to register to access the GSEA software. I downloaded the GSEA v4.0.3 version for Mac App.  
 # Used the code on week 7 lectures slide 35 in R, to download the Baderlab files. I needed to install and load the RCurl package in order for this to work. 
 # Now using GSEA, I loaded both my files (baderlab file & rank list). I clicked on the Run GSEAPreranked option under tools and filled out the correct parameters as suggested (referred to slide 30, week 7 lectures)
-
+# The run was successful, and I was redirected to a page with the results by clicking on the result, under GSEA Reports. 
 
 ----
 '''What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype?''' <br><br>
-
-'''What is its pvalue, ES, NES and FDR associated with it.''' <br><br>
-
-'''How many genes in its leading edge?''' <br><br>
-
+The phenotype referring to na_pos is the Mesenchymal sub type, and the na_neg is the Immunoreactive subtype. <br>
+''Top gene set for each is:'' <br>
+Mesenchymal: "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION" <br>
+Immunoreactive: "HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE" <br>
+<br>
+'''What is its pvalue, ES, NES and FDR associated with it.''' <br>
+Mesenchymal: <br>[[https://github.com/bcb420-2020/student_narasi15/blob/master/images/MESENCHYMAL.png|width=300px]]<br>
+Immunoreactive: <br>[[https://github.com/bcb420-2020/student_narasi15/blob/master/images/Immunoreactive.png|width=300px]]<br>
+<br>
+'''How many genes in its leading edge?''' <br>
+Based on the images above, we are shown the tags percentage and the gene size. We the calculate the number of genes in the leading edge as such: <br>
+Mesenchymal: 193(0.57) = 110.01, so about 110 genes <br>
+Immunoreactive: 94(0.7) = 65.8, so about 66 genes
+<br>
+<br>
 '''What is the top gene associated with this geneset?''' <br>
+If we click on the GD Details link, in the top row of each subtype, we are lead to the following top genes: <br>
+Mesenchymal: FBN1 <br>
+[[https://github.com/bcb420-2020/student_narasi15/blob/master/images/menschymal_top.png|width=300px]] <br>
+Immunoreactive: PROCR <br>
+[[https://github.com/bcb420-2020/student_narasi15/blob/master/images/immuno_top.png|width=300px]] <br>
 
 == External Resources ==
 https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html
