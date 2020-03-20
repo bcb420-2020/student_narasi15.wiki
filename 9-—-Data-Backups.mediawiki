@@ -1,7 +1,8 @@
 __NOTOC__
 == Objectives ==
 This journal covers the Data Backups Best Practices unit of the Basic course prep under the Preparatory Materials. <br>
-Time estimated: 3 h; taken  h ; date started: 2020-02-22; date completed: 2020-03-19
+Time estimated: 3 h; taken  3h ; date started: 2020-02-22; date completed: 2020-03-19 <br>
+* The duration of this journal was actually 3 hrs, even though I started writing it a few weeks back...
 
 == Process ==
 I've never before done a backup of all the important files on my mac, mostly because I did not think it was an urgent need. I used to regularly use another laptop which contained a lot of highly-sensitive information; I do regular backups to that one on an external hard drive, I bought (My Book, 320GB). Even though my mac does not contain much private information, it would be inconvenient if I lose several work/school related documents. <br>
