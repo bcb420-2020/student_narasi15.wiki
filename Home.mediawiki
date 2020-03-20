@@ -10,7 +10,7 @@ __TOC__
 * '''Link to Repo:''' https://github.com/bcb420-2020/student_narasi15
 
 == Journal Entries ==
-* [[Initial Setup Task | https://github.com/bcb420-2020/student_narasi15/wiki/1-%E2%80%94--Initial-Setup-Task]]
+* [[Initial Setup Task (Docker) | https://github.com/bcb420-2020/student_narasi15/wiki/1-%E2%80%94--Initial-Setup-Task]]
 * [[MediaWiki Syntax | https://github.com/bcb420-2020/student_narasi15/wiki/2-%E2%80%94--MediaWiki-Syntax]]
 * [[Plagiarism & Academic Integrity | https://github.com/bcb420-2020/student_narasi15/wiki/3-%E2%80%94--Plagiarism-and-Academic-Integrity]]
 * [[Assignment 1 | https://github.com/bcb420-2020/student_narasi15/wiki/4-%E2%80%94-Assignment-%231]]
