@@ -1,6 +1,12 @@
 == My Insights ==
 ----
 <i>
+" It took a while for me to take the time to do a backup. I never really understood the importance until I realized how much of an inconvenience it would be to lose work/school related files that I use daily. I did a lot of readings and realized you can do backups in many ways, and they can be done based on the importance stuff needed to be backed up. I thought it would be easy to do an offsite backup, perhaps on the cloud. The cloud has a great reputation of being safe and secure. However depending on how you manage your passwords on the cloud, it can be susceptible to hacks. When I really thought about the stuff I need to backup, it only includes the stuff in my Documents. I like to keep my files organized, and the only files I ever really need is all organized under Documents. So I used Time Machine to back up my files to an external hard drive. I considered using Dropbox, but the trial version only provides 2GB of free space on the cloud. 
+" <br>
+— 2020-03-19
+</i>
+----
+<i>
 "The struggles to finish an assignment are real. Especially with balancing other course work. I have not taken any biology related courses in Uni, hence I find it really hard to understand and complete these report-like assignments ahead of time. Need to shift my priority and focus to this course to finish up the last assignment really well..
 Plan for next assignment: Break it down into smaller, doable chunks and start as early as possible. Attend office hours, ask more questions to Prof. <br>
 — 2020-03-03
