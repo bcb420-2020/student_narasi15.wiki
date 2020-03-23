@@ -1,7 +1,15 @@
 Time estimated: 4 hrs ; taken  hrs; date started: 2020-03-23; date completed: 
 ----
 == Process ==
+* Visited the Nucleic Acids Research Journal (NAR) site
+* looked through GenBank (which provides a collected of annotated nucleotide sequences and their protein translations)
+* Bioinformatics.ca has changed its site appearance quite a bit, there is no links directory under the Resources tab. It was a little hard to navigate through. Entered in the search bar ''disorder''; result: could not find
+* I found Stack overflow the most comforting to use, since that is my go to site to visit when I'm working on assignments. 
 
 == Outlooks and Conclusion ==
+* Modelling and interpreting biological components is the fundamental focus of bio informatics
+* Data is nothing without interpretation and analysis. 
+* Constant need to update our databases, repos and information sources for quality research. We cannot understand biology without proper biological data management of our online databases.
 
 == External Resources ==
+* Readings provided by Task8 under preparatory materials
