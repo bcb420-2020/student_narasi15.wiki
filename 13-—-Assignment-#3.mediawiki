@@ -1,8 +1,15 @@
+__NOTOC__
 == Objectives ==
 This journal entry will outline my progress while completing assignment 3. <br>
 Time estimated: 7 d; taken:  d; date started: 2020-03-23; date completed: 
 <br> 
 ----
+== Progress ==
+First thing, I learnt how to use the child document to incorporate the summaries of A1 and A2, by doing the following: <br>
+```r
+{r test-main, child = 'knitr-child.Rmd'}  
+```
+I created more concise, Rmd files summarizing the contents of A1, I also had to finish some part of A2.
 
 == Conclusions and Outlook ==
 
