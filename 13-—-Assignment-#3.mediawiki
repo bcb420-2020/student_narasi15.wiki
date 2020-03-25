@@ -9,7 +9,9 @@ First thing, I learnt how to use the child document to incorporate the summaries
 ```r
 {r test-main, child = 'knitr-child.Rmd'}  
 ```
-I created more concise, Rmd files summarizing the contents of A1, I also had to finish some part of A2.
+I created more concise, Rmd files summarizing the contents of A1, I also had to finish some part of A2. <br>
+I used tabs to summarize the previous assignment contents:
+<code>## Summaries of previous assignments {.tabset .tabset-fade}</code>
 
 == Conclusions and Outlook ==
 * I realized how inconsistent and messy my fist 2 assignments were to read. The html files was overloaded with so much information, that it was almost unreadable. I'm focusing more on the html output in A3. <br>
