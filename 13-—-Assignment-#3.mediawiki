@@ -12,6 +12,11 @@ First thing, I learnt how to use the child document to incorporate the summaries
 I created more concise, Rmd files summarizing the contents of A1, I also had to finish some part of A2. <br>
 I used tabs to summarize the previous assignment contents: <br>
 <code>## Summaries of previous assignments {.tabset .tabset-fade}</code> <br>
+<br>
+Download necessary applications: <br>
+* Cytoscape Desktop version 3.7.2 <br>
+* Java 8 <br>
+* GSEA desktop 
 
 == Conclusions and Outlook ==
 * I realized how inconsistent and messy my first 2 assignments were to read. The html files were overloaded with so much information, that it was almost unreadable. I'm focusing more on the html output in A3. <br>
