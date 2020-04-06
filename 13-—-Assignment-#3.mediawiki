@@ -17,6 +17,11 @@ Download necessary applications: <br>
 * Cytoscape Desktop version 3.7.2 <br>
 * Java 8 <br>
 * GSEA desktop 
+<br>
+When trying to run the latest baderlab genesets and my ranked file, I was getting the following error: <br>
+<code>Error: After pruning, none of the gene sets passed size thresholds</code> <br>
+I later on found out the format of my ranked file contained ensembl gene ids, instead of HUGO symbols as the rownames. After changing it to rownames, I was able to perform my analysis using GSEA. 
+
 
 == Conclusions and Outlook ==
 * I realized how inconsistent and messy my first 2 assignments were to read. The html files were overloaded with so much information, that it was almost unreadable. I'm focusing more on the html output in A3. <br>
